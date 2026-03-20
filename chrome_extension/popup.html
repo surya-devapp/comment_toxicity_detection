@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Toxicity Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🛡️ Toxicity Check</h2>
+    <textarea id="inputText" placeholder="Paste a comment here to analyze..." rows="4"></textarea>
+    <button id="analyzeBtn">Analyze Comment</button>
+    
+    <div id="loader" class="hidden">Analyzing...</div>
+    
+    <div id="result" class="hidden">
+      <h3>Status: <span id="statusText"></span></h3>
+      <div id="scores"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

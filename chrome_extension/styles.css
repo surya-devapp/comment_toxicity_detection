@@ -1,0 +1,15 @@
+body { width: 320px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 15px; background: #f9f9f9; }
+.container { display: flex; flex-direction: column; gap: 10px; }
+h2 { margin: 0 0 10px 0; font-size: 18px; color: #333; }
+textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; resize: none; box-sizing: border-box; }
+button { padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+button:hover { background: #0056b3; }
+button:disabled { background: #cccccc; cursor: not-allowed; }
+.hidden { display: none; }
+#loader { text-align: center; font-style: italic; color: #666; margin-top: 10px; }
+#result { margin-top: 10px; padding: 10px; background: white; border-radius: 4px; border: 1px solid #ddd; }
+h3 { margin: 0 0 10px 0; font-size: 14px; }
+.score-row { display: flex; justify-content: space-between; margin-bottom: 5px; font-size: 13px; }
+.safe { color: green; }
+.toxic { color: red; }
+.review { color: orange; }
